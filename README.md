@@ -22,7 +22,7 @@ Cough in screen 💻
 • 🪟 Windows
 
 ## 📂 ongoing experiments  
-• 🧠 Hackerrank & Codeforces  
+• 🧠 Hackerrank, Codeforces & Leetcode  
 • 🤖 Playing with AIs  
 • 🔧 Breaking things to understand them  
 
