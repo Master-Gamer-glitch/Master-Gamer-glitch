@@ -17,7 +17,7 @@ Cough in screen 💻
 • 🐧 Linux tooling / DSA  
 
 ## 🖥️ daily drivers  
-• 🐧 Fedora (Wayland) (Asahi yes im poor)  
+• 🐧 Fedora (Wayland) (Asahi)  
 • 🍎 macOS    
 • 🪟 Windows
 
