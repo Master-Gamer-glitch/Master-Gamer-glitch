@@ -2,6 +2,7 @@
 Yo. i’m StarrLord.  Certified Autonomous.  
 Developer since December 2019.  
 Access StarrBin here: https://binstarrlord.web.app
+Access StarrPlay here: https://drive.google.com/file/d/1w-BNw5mJXbopxU8QVXDVP1zw24JPKjDN/view
 
 ## 🧠 vibe check / perspective  
 occasionally smart. usually weird. rarely understood.  
